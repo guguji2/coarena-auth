@@ -1,6 +1,6 @@
 # coarena-auth
 
-> Coarena（[coarena.ai](https://coarena.ai) 的 Model API）在 **magpie** 与 **OpenCode** 里的接入插件。
+> Coarena 接入 magpie / OpenCode —— 完成 Coarena 登录、自动签发 API Key，模型清单动态获取，每日额度显示。
 > provider id：`coarena` · 接口：OpenAI Chat Completions · baseURL `https://coarena.ai/api/v1`
 
 
@@ -8,7 +8,7 @@
 
 ## 有什么
 
-- **模型清单自动获取**
+- **模型清单动态获取**：登录后从 `GET /api/v1/models` 取当前可用的模型，上游新增或下线自动跟随，插件里不写死任何模型名
 - **两种登录**：浏览器一键登录（自动签发 key）或粘贴 `coa_` key
 - **额度跟网页端一致**：卡片显示 `9% left today`，重置时间按本地时区（`Resets at 8:00 AM`）
 - **按模型能力声明**：context / max output / 视觉 / 推理档位都取自上游的 `capabilities`，host 能正确显示
@@ -114,11 +114,12 @@ magpie plugin logout coarena            # 连带忘掉登录态
 
 ## English summary
 
-Coarena (coarena.ai) provider for magpie and OpenCode, over its OpenAI-compatible
-`https://coarena.ai/api/v1`. The model list is fetched from `GET /api/v1/models` after sign-in,
-so it always follows what the service currently serves — no model names are pinned in the plugin.
+Coarena plugin for Magpie and OpenCode: dynamic models, API key sign-in that runs in your
+own browser, and daily quota visibility.
+
+Models come from `GET /api/v1/models` after sign-in — nothing is pinned in the plugin.
 Two sign-in methods: one launches a dedicated browser window (Chrome or Edge, separate profile,
-CDP) and mints a `coa_` API key inside the coarena.ai page context so nothing is copied by hand;
+CDP) and mints the `coa_` API key inside the coarena.ai page context so nothing is copied by hand;
 the other pastes an existing key. The card reports today's quota the way the site does
 (`9% left today`). Unofficial; not affiliated with Coasty Systems.
 

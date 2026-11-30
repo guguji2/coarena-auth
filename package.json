@@ -1,7 +1,7 @@
 {
   "name": "coarena-auth",
   "version": "1.1.0",
-  "description": "Coarena（coarena.ai）接入 magpie / OpenCode：浏览器一键登录自动签发 coa_ key，模型清单登录后从上游自动获取，额度按网页端显示",
+  "description": "Coarena plugin for Magpie and OpenCode: dynamic models, API key sign-in that runs in your own browser, and daily quota visibility.",
   "type": "module",
   "main": "./opencode.mjs",
   "exports": {
