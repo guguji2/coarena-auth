@@ -3,18 +3,15 @@
 > Coarena（[coarena.ai](https://coarena.ai) 的 Model API）在 **magpie** 与 **OpenCode** 里的接入插件。
 > provider id：`coarena` · 接口：OpenAI Chat Completions · baseURL `https://coarena.ai/api/v1`
 
-**Unofficial.** 这个包与 Coarena / Coasty Systems 没有隶属关系，也没得到它们的背书；
-名字与商标归各自所有者。它调用的是 Coarena 页面自己在用的接口，那些接口随时可能变。
 
 ---
 
 ## 有什么
 
-- **23 个模型**：DeepSeek V4.1 Flash 1017、Gemini 3.8 Flash / 4 Argon / 4 Carbon、
-  GPT-6 / 6.1 / 6.2 系列、Grok 4.7 …，带 context / max output / 视觉 / 推理档位
+- **模型清单自动获取**
 - **两种登录**：浏览器一键登录（自动签发 key）或粘贴 `coa_` key
-- **模型清单自动刷新**：登录后按上游 `/api/v1/models` 覆盖内置清单
 - **额度跟网页端一致**：卡片显示 `9% left today`，重置时间按本地时区（`Resets at 8:00 AM`）
+- **按模型能力声明**：context / max output / 视觉 / 推理档位都取自上游的 `capabilities`，host 能正确显示
 
 ## 安装
 
@@ -90,21 +87,15 @@ CHROME_PATH → EDGE_PATH → Program Files\Google\Chrome
 
 ## 模型
 
-未登录时按内置清单显示 23 个；登录后 `provider.models()` 用上游最新清单覆盖，新模型上线不用等插件更新。
-`variants` 取自每个模型的 `capabilities.efforts`，比如 `deepseek-v4-1-flash-1017` 是 `none / high / max`。
+模型清单**由上游决定**，插件每次都用 `GET /api/v1/models` 取当前可用的那些，
+所以你看到的就是 Coarena 现在真正在服务的模型，与网页端一致。
+未登录时列表是空的，登录后立刻按上游填满。
 
-## 额度
+magpie 默认只把其中几个暴露给 agent，其余在「未挑选」里；全部放开：
 
-卡片读数来自 `GET /api/v1/key` 的 `usage_today` 与 `limits`，文案与网页端一致：
-
+```powershell
+magpie provider models coarena all      # 或 all / best / free 之类的挑法
 ```
-9% left today          ← display
-Resets at 8:00 AM      ← resetsAt（UTC 零点，按本地时区渲染）
-进度条 91.3%            ← used（已用比例）
-```
-
-想多放模型就 `magpie provider models coarena all`（默认只暴露 3 个）。
-
 ## 卸载
 
 ```powershell
@@ -123,11 +114,12 @@ magpie plugin logout coarena            # 连带忘掉登录态
 
 ## English summary
 
-Coarena (coarena.ai) provider for magpie and OpenCode. 23 models over the OpenAI-compatible
-`https://coarena.ai/api/v1`. Two sign-in methods: one launches a dedicated browser window
-(Chrome or Edge, separate profile, CDP) and mints a `coa_` API key inside the coarena.ai page
-context so nothing is copied by hand; the other pastes an existing key. Models refresh from
-`/api/v1/models` after sign-in, and the card reports today's quota the way the site does
+Coarena (coarena.ai) provider for magpie and OpenCode, over its OpenAI-compatible
+`https://coarena.ai/api/v1`. The model list is fetched from `GET /api/v1/models` after sign-in,
+so it always follows what the service currently serves — no model names are pinned in the plugin.
+Two sign-in methods: one launches a dedicated browser window (Chrome or Edge, separate profile,
+CDP) and mints a `coa_` API key inside the coarena.ai page context so nothing is copied by hand;
+the other pastes an existing key. The card reports today's quota the way the site does
 (`9% left today`). Unofficial; not affiliated with Coasty Systems.
 
 ## License

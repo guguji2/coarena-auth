@@ -31,5 +31,13 @@
   "magpie": {
     "maxConcurrency": 4,
     "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PHBhdGggZD0iTTI5LjM1NSAxMS44QTE0IDE0IDAgMSAwIDI5LjM1NSAyMC4yTDI0LjUyMSAyMC4yQTkuNSA5LjUgMCAxIDEgMjQuNTIxIDExLjhaTTE0LjggOS4yaDIuNGExLjQgMS40IDAgMCAxIDEuNCAxLjR2Mi40YTEuNCAxLjQgMCAwIDEtMS40IDEuNGgtMi40YTEuNCAxLjQgMCAwIDEtMS40LTEuNHYtMi40YTEuNCAxLjQgMCAwIDEgMS40LTEuNFpNMTQuOCAxNy42aDIuNGExLjQgMS40IDAgMCAxIDEuNCAxLjR2Mi40YTEuNCAxLjQgMCAwIDEtMS40IDEuNGgtMi40YTEuNCAxLjQgMCAwIDEtMS40LTEuNHYtMi40YTEuNCAxLjQgMCAwIDEgMS40LTEuNFoiIGZpbGw9IiMxZDFkMWYiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMuMiwzLjIpIHNjYWxlKDAuOCkiLz48L3N2Zz4="
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/guguji2/magpie-coarena-auth.git"
+  },
+  "homepage": "https://github.com/guguji2/magpie-coarena-auth#readme",
+  "bugs": {
+    "url": "https://github.com/guguji2/magpie-coarena-auth/issues"
   }
 }
