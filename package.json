@@ -34,10 +34,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/guguji2/magpie-coarena-auth.git"
+    "url": "git+https://github.com/guguji2/coarena-auth.git"
   },
-  "homepage": "https://github.com/guguji2/magpie-coarena-auth#readme",
+  "homepage": "https://github.com/guguji2/coarena-auth#readme",
   "bugs": {
-    "url": "https://github.com/guguji2/magpie-coarena-auth/issues"
+    "url": "https://github.com/guguji2/coarena-auth/issues"
   }
 }
