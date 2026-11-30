@@ -1,0 +1,35 @@
+{
+  "name": "magpie-coarena-auth",
+  "version": "1.1.0",
+  "description": "Coarena in magpie: 浏览器一键登录自动签发 coa_ API Key，23 个模型（DeepSeek / Gemini / GPT-6 / Grok …）",
+  "type": "module",
+  "main": "./opencode.mjs",
+  "exports": {
+    ".": "./opencode.mjs"
+  },
+  "files": [
+    "opencode.mjs",
+    "index.mjs",
+    "browser-signin.mjs",
+    "cdp.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "magpie",
+    "auth",
+    "provider",
+    "coarena",
+    "arena",
+    "magpie-plugin",
+    "deepseek",
+    "gemini"
+  ],
+  "license": "MIT",
+  "magpie": {
+    "maxConcurrency": 4,
+    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PHBhdGggZD0iTTI5LjM1NSAxMS44QTE0IDE0IDAgMSAwIDI5LjM1NSAyMC4yTDI0LjUyMSAyMC4yQTkuNSA5LjUgMCAxIDEgMjQuNTIxIDExLjhaTTE0LjggOS4yaDIuNGExLjQgMS40IDAgMCAxIDEuNCAxLjR2Mi40YTEuNCAxLjQgMCAwIDEtMS40IDEuNGgtMi40YTEuNCAxLjQgMCAwIDEtMS40LTEuNHYtMi40YTEuNCAxLjQgMCAwIDEgMS40LTEuNFpNMTQuOCAxNy42aDIuNGExLjQgMS40IDAgMCAxIDEuNCAxLjR2Mi40YTEuNCAxLjQgMCAwIDEtMS40IDEuNGgtMi40YTEuNCAxLjQgMCAwIDEtMS40LTEuNHYtMi40YTEuNCAxLjQgMCAwIDEgMS40LTEuNFoiIGZpbGw9IiMxZDFkMWYiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMuMiwzLjIpIHNjYWxlKDAuOCkiLz48L3N2Zz4="
+  }
+}

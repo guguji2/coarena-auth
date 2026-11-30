@@ -1,0 +1,12 @@
+# 不要提交的东西
+*.tgz
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+bun.lockb
+.DS_Store
+.env
+*.log
+
+# 本地跑出来的东西
+dist/
