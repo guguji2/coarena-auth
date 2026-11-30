@@ -1,4 +1,4 @@
-# magpie-coarena-auth
+# coarena-auth
 
 > Coarena（[coarena.ai](https://coarena.ai) 的 Model API）在 **magpie** 与 **OpenCode** 里的接入插件。
 > provider id：`coarena` · 接口：OpenAI Chat Completions · baseURL `https://coarena.ai/api/v1`
@@ -17,7 +17,7 @@
 
 ```powershell
 # 从 npm
-magpie plugin add magpie-coarena-auth
+magpie plugin add coarena-auth
 
 # 直接从 GitHub（仓库根就是包根）
 magpie plugin add github:<owner>/magpie-coarena-auth
@@ -99,7 +99,7 @@ magpie provider models coarena all      # 或 all / best / free 之类的挑法
 ## 卸载
 
 ```powershell
-magpie plugin rm magpie-coarena-auth
+magpie plugin rm coarena-auth
 magpie plugin logout coarena            # 连带忘掉登录态
 ```
 

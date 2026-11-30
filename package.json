@@ -1,5 +1,5 @@
 {
-  "name": "magpie-coarena-auth",
+  "name": "coarena-auth",
   "version": "1.1.0",
   "description": "Coarena（coarena.ai）接入 magpie / OpenCode：浏览器一键登录自动签发 coa_ key，模型清单登录后从上游自动获取，额度按网页端显示",
   "type": "module",
