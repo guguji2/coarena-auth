@@ -1,7 +1,6 @@
 # coarena-auth
 
 > Coarena 接入 magpie / OpenCode —— 完成 Coarena 登录、自动签发 API Key，模型清单动态获取，每日额度显示。
-> provider id：`coarena` · 接口：OpenAI Chat Completions · baseURL `https://coarena.ai/api/v1`
 
 
 ---
@@ -13,6 +12,7 @@
 - **额度跟网页端一致**：卡片显示 `9% left today`，重置时间按本地时区（`Resets at 8:00 AM`）
 - **按模型能力声明**：context / max output / 视觉 / 推理档位都取自上游的 `capabilities`，host 能正确显示
 
+provider id coarena · OpenAI Chat Completions · baseURL https://coarena.ai/api/v1\n
 ## 安装
 
 ```powershell
